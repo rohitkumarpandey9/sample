@@ -1,0 +1,44 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "iPhone 14",
+      "model": "A2882",
+      "image": "https://iplanet.one/cdn/shop/files/iPhone_14_Blue_PDP_Image_Position-1A__WWEN.jpg?v=1691142210&width=1100",
+      "price": 69999,
+      "rating": 4.7
+    },
+    {
+      "id": 2,
+      "name": "Samsung Galaxy S23",
+      "model": "SM-S911B",
+      "image": "https://images.samsung.com/is/image/samsung/p6pim/in/sm-s711blgcins/gallery/in-galaxy-s23-fe-s711-479553-sm-s711blgcins-538355966?$684_547_PNG$",
+      "price": 64999,
+      "rating": 4.5
+    },
+    {
+      "id": 3,
+      "name": "OnePlus 11",
+      "model": "CPH2447",
+      "image": "https://www.oneplus.com/content/dam/oasis/page/2023/global/home/salami-share.jpg",
+      "price": 56999,
+      "rating": 4.4
+    },
+    {
+      "id": 4,
+      "name": "Xiaomi 13 Pro",
+      "model": "2210132C",
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-note-13-pro/m/46f40b1ac9e4e9c3228dc89ee3d12c0e.jpg",
+      "price": 58999,
+      "rating": 4.3
+    },
+    {
+      "id": 5,
+      "name": "Google Pixel 7",
+      "model": "GVU6C",
+      "image": "https://fdn.gsmarena.com/imgroot/reviews/22/google-pixel-7/lifestyle/-1200w5/gsmarena_035.jpg",
+      "price": 59999,
+      "rating": 4.6
+    }
+  ]
+}

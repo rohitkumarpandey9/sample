@@ -1,0 +1,33 @@
+
+*{
+    margin: 0PX;
+    padding: 0PX;
+}
+body{
+    background-color: rgb(113, 35, 190);
+}
+nav, ul{
+    display: flex;
+}
+ li{
+    list-style: none;
+ }
+ ul{
+    gap: 30px;
+ }
+nav{
+    height: 40PX;
+   background-color: #fff;
+   align-items: center;
+ }
+ input{
+    margin-left: 400px;
+    width: 400px;
+    height: 20px;
+    
+ }
+ ::placeholder{
+    color: rgb(43, 37, 37);
+     text-align: left;
+     font-size: 15px; 
+ }

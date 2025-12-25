@@ -1,0 +1,90 @@
+/* facebook.css */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #f0f2f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.facebook {
+  background: #fff;
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  width: 360px;
+  text-align: center;
+}
+
+.facebook h1 {
+  color: #1877f2;
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.facebook form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.facebook p {
+  font-size: 16px;
+  margin: 10px 0;
+  color: #606770;
+}
+
+.facebook input {
+  padding: 12px;
+  border: 1px solid #dddfe2;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: border 0.3s;
+}
+
+.facebook input:focus {
+  border: 1px solid #1877f2;
+}
+
+.facebook img#hide {
+  position: absolute;
+  right: 15px;
+  top: 38%;
+  cursor: pointer;
+  opacity: 0.7;
+}
+
+.facebook button {
+  background: #1877f2;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.facebook button:hover {
+  background: #145db2;
+}
+
+.facebook a {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #1877f2;
+  text-decoration: none;
+}
+
+.facebook a:hover {
+  text-decoration: underline;
+}
+form img{
+  margin-right: 530px;
+  margin-top: 108px;
+}

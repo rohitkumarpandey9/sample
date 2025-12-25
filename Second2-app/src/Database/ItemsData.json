@@ -1,0 +1,77 @@
+{
+  "products": [
+    {
+      "id": "p101",
+      "name": "Wireless Headphones",
+      "category": "Electronics",
+      "price": 1999,
+      "inStock": true,
+      "description": "High-quality wireless headphones with noise cancellation.",
+      "image": "https://m.media-amazon.com/images/I/51FNnHjzhQL._UF1000,1000_QL80_.jpg"
+    },
+    {
+      "id": "p102",
+      "name": "Running Shoes",
+      "category": "Footwear",
+      "price": 2499,
+      "inStock": true,
+      "description": "Comfortable running shoes for everyday exercise.",
+      "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQ7Jqdr45EMepyhh7QPCpTv2VuShEcjlVV6a6V6sxwLg5kHv6NqbFB2Ke4QNwvoPu9vYZvo1WbdgC9zHqTgki0LTu8ly2jah7QSHow17mCT0UfMlfKRycrmfPI"
+    },
+    {
+      "id": "p103",
+      "name": "Smart Watch",
+      "category": "Electronics",
+      "price": 3499,
+      "inStock": false,
+      "description": "Smart watch with heart rate monitor and GPS tracking.",
+      "image": "https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw61458d43/images/Titan/Catalog/90188AP01_1.jpg?sw=600&sh=600"
+    },
+    {
+      "id": "p104",
+      "name": "Cotton T-Shirt",
+      "category": "Clothing",
+      "price": 799,
+      "inStock": true,
+      "description": "100% cotton t-shirt available in multiple colors.",
+      "image": "https://content-management-files.canva.com/c49446ad-efb4-415e-81d8-7de6f12bf611/ProductNotebookDesign.png"
+    },
+    {
+        "id": "p105",
+      "name": "Cotton T-Shirt",
+      "category": "Clothing",
+      "price": 799,
+      "inStock": true,
+      "description": "100% cotton t-shirt available in multiple colors.",
+      "image": "https://content-management-files.canva.com/c49446ad-efb4-415e-81d8-7de6f12bf611/ProductNotebookDesign.png"
+
+    },
+    {
+      "id": "p106",
+      "name": "Cotton T-Shirt",
+      "category": "Clothing",
+      "price": 799,
+      "inStock": true,
+      "description": "100% cotton t-shirt available in multiple colors.",
+      "image": "https://content-management-files.canva.com/c49446ad-efb4-415e-81d8-7de6f12bf611/ProductNotebookDesign.png"
+    },
+      {
+      "id": "p107",
+      "name": "Wireless Headphones",
+      "category": "Electronics",
+      "price": 1999,
+      "inStock": true,
+      "description": "High-quality wireless headphones with noise cancellation.",
+      "image": "https://m.media-amazon.com/images/I/51FNnHjzhQL._UF1000,1000_QL80_.jpg"
+    },
+     {
+      "id": "p102",
+      "name": "Running Shoes",
+      "category": "Footwear",
+      "price": 2499,
+      "inStock": true,
+      "description": "Comfortable running shoes for everyday exercise.",
+      "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQ7Jqdr45EMepyhh7QPCpTv2VuShEcjlVV6a6V6sxwLg5kHv6NqbFB2Ke4QNwvoPu9vYZvo1WbdgC9zHqTgki0LTu8ly2jah7QSHow17mCT0UfMlfKRycrmfPI"
+    }
+]
+}
